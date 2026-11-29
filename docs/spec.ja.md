@@ -6,7 +6,7 @@
 
 ## 対象バージョン
 
-- Caddy v2.10.0 以降（`go.mod` は `github.com/caddyserver/caddy/v2` の v2.10.0 を要求する。libdns 1.x を使う最初の版。CI は v2.11.9 でビルドする）、Go 1.26
+- Caddy v2.10.0 以降（`go.mod` は `github.com/caddyserver/caddy/v2` の v2.10.0 を要求する。libdns 1.x を使う最初の版。CI は v2.10.0 と v2.11.9 でビルドする）、Go 1.26
 - libdns v1.1.1、`github.com/libdns/muumuu` v0.1.0
 - モジュールパス: `github.com/caddy-dns/muumuu`、パッケージ名: `muumuu`
 

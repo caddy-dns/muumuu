@@ -6,7 +6,7 @@ A thin wrapper that registers the libdns provider for the Muumuu-Domain API v2 (
 
 ## Target versions
 
-- Caddy v2.10.0 or later (`go.mod` requires `github.com/caddyserver/caddy/v2` v2.10.0, the first release on libdns 1.x; CI builds with v2.11.9), Go 1.26
+- Caddy v2.10.0 or later (`go.mod` requires `github.com/caddyserver/caddy/v2` v2.10.0, the first release on libdns 1.x; CI builds with v2.10.0 and v2.11.9), Go 1.26
 - libdns v1.1.1, `github.com/libdns/muumuu` v0.1.0
 - Module path: `github.com/caddy-dns/muumuu`, package name: `muumuu`
 

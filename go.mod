@@ -6,7 +6,7 @@ require (
 	github.com/caddyserver/caddy/v2 v2.10.0
 	github.com/caddyserver/certmagic v0.23.0
 	github.com/libdns/libdns v1.1.1
-	github.com/libdns/muumuu v0.1.0
+	github.com/libdns/muumuu v0.1.1
 )
 
 require (
