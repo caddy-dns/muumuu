@@ -1,8 +1,9 @@
-// Package muumuu registers the Muumuu-Domain API v2 libdns provider as a
-// Caddy DNS provider module (dns.providers.muumuu).
+// Package muumuu is the Caddy DNS provider module (dns.providers.muumuu) for
+// Muumuu Domain (ムームードメイン). It lets Caddy solve ACME DNS-01 challenges
+// by managing DNS records through the Muumuu Domain API v2.
 //
-// The actual DNS operations live in github.com/libdns/muumuu. This
-// package only receives and validates the configuration.
+// The actual DNS operations live in github.com/libdns/muumuu. This package
+// only receives and validates the configuration.
 package muumuu
 
 import (
@@ -18,7 +19,12 @@ import (
 	muumuu "github.com/libdns/muumuu"
 )
 
-// Provider is a Caddy module that embeds the libdns/muumuu provider.
+// Provider is the Caddy DNS provider module for Muumuu Domain (ムームードメイン),
+// used to solve ACME DNS-01 challenges by managing DNS records through the
+// Muumuu Domain API v2.
+//
+// It embeds the libdns/muumuu provider and needs a personal access token (PAT)
+// with the permissions domains:read, dns:read and dns:write.
 type Provider struct {
 	*muumuu.Provider
 
